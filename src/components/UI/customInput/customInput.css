@@ -1,0 +1,31 @@
+.input-controller {
+    /* position: relative; */
+    width: 400px;
+    padding: 8px;
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+}
+
+.input-controller-bg {
+    background: #E8E8E8;
+    border: 1px solid #DDDDDD;
+}
+
+.input-controller-nobg {
+    background: white;
+    border: 2px solid #DDDDDD;
+}
+
+.input-controller>input {
+    /* width: 400px; */
+    width: 100%;
+    outline: none;
+    border: none;
+    padding: 8px;
+    /* background: #E8E8E8; */
+    background: transparent;
+    /* border-radius: 25px; */
+    font-size: 14px;
+    font-family: samim;
+}

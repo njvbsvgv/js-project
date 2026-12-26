@@ -1,0 +1,14 @@
+export const addToBasket = (productIs) => {
+
+
+
+
+
+
+
+
+
+
+
+    
+}

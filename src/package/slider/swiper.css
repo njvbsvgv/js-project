@@ -1,0 +1,18 @@
+.swiper-slider-holder {
+    width: 100%;
+    overflow: hidden;
+    border-radius: 25px;
+}
+
+.swiper-slider-gallery {
+    width: 100%;
+    display: flex;
+    position: relative;
+    left: 0;
+    /* transition: 1s; */
+}
+
+.swiper-slider-item {
+    width: auto;
+    flex-shrink: 0;
+}

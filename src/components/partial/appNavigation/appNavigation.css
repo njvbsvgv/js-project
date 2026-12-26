@@ -1,0 +1,18 @@
+.app-navigation-container {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.appNavigation-text {
+    margin: 0;
+    cursor: pointer;
+}
+
+.appNavigation-text-active {
+    color: black;
+}
+
+.appNavigation-text-inactive {
+    color: rgb(130, 130, 130);
+}

@@ -1,0 +1,17 @@
+.logo-controller {
+    display: flex;
+    align-items: center;
+    background: transparent;
+    outline: none;
+    border: none;
+    gap: 5px;
+}
+
+.logo-text {
+    font-size: 17px;
+    color: #FE8B1E;
+}
+
+/* .logo {
+
+} */

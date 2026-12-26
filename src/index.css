@@ -1,0 +1,11 @@
+@font-face {
+    font-family: samim;
+    src: url(./assets/fonts/Samim-FD.ttf);
+}
+
+
+body {
+    margin: 0;
+    font-family: samim;
+    height: 100%;
+}
